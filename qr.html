@@ -4,17 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="HandheldFriendly" content="true" />
-  <title>Redirecting to UPI ...</title>
+  <title>Stuck? Open in your browser ...</title>
   <link rel="canonical" href="https://ppeapen.github.io/word-of-life/qr.html" />
   <meta name="robots" content="noindex, nofollow, max-snippet:-1, noarchive" />
-  <script>
-    window.location.href = "upi://pay?pa=9633280848@axl&pn=ALEX%20MUSARIATH%20KURUVILLA&cu=INR&mc=0000&mode=02&purpose=00";
-  </script>
 </head>
 <body>
-  <div style="text-align:center; margin-top: 100px;"
+  <div style="text-align:center; margin-top: 100px;">
+    <h2>Complete Your UPI Payment</h2>
+
   <p>Opening your UPI app...</p>  
-  <a 
+  <a id="upi-btn"
       href="upi://pay?pa=9633280848@axl&pn=ALEX%20MUSARIATH%20KURUVILLA&cu=INR&mc=0000&mode=02&purpose=00"
       style="
         display: inline-block; 
@@ -26,8 +25,20 @@
         font-size: 16px; 
         font-weight: bold; 
         border-radius: 8px;"
-        >Tap Here To Start UPI App Manually
+        >Start UPI App Manually
 </a>
+
+<p style="font-size: 16px; color: #555; margin-top: 80px;">
+    <strong>Stuck on this screen?</strong><br>
+    Tap the menu icon (<strong>⋮</strong> or <strong>•••</strong>) in the corner and choose <strong>Open in Browser</strong>.
+  </p>
 </div>
+
+
+<script>
+  setTimeout(function() {
+    window.location.href = "upi://pay?pa=9633280848@axl&pn=ALEX%20MUSARIATH%20KURUVILLA&cu=INR&mc=0000&mode=02&purpose=00";
+  }, 500);
+  </script>
 </body>
 </html>
