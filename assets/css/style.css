@@ -282,6 +282,9 @@ iframe {
     display: block;
     border-style: none;
 }
+.hidden {
+    visibility: hidden;
+}
 .dropcap {
     float: left;
     line-height: 0.9;
